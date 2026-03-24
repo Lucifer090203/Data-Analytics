@@ -1,0 +1,26 @@
+=== CSV DATA ANALYSIS ===
+
+Column: user_id
+mean_value: 25.5
+max_value: 50
+min_value: 1
+
+Column: session_duration
+mean_value: 72.38
+max_value: 120
+min_value: 6
+
+Column: pages_visited
+mean_value: 11.58
+max_value: 20
+min_value: 1
+
+Column: purchase_value
+mean_value: 241.18
+max_value: 480
+min_value: 6
+
+=== TEXT DATA ANALYSIS ===
+mean_value: 58.14
+maximum_value: 100
+minimum_value: 10
